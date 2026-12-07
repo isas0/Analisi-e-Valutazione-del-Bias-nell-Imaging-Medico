@@ -1,0 +1,14 @@
+torch
+torchvision
+timm
+torchxrayvision
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+Pillow
+matplotlib
+seaborn
+tqdm
+python-dotenv
